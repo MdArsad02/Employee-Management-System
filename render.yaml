@@ -1,0 +1,10 @@
+﻿services:
+  - type: web
+    name: employee-management-backend
+    runtime: docker
+    plan: free
+    region: singapore
+    branch: main
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    autoDeployTrigger: commit
