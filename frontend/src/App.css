@@ -1,0 +1,109 @@
+
+/* Global styles */
+body {
+    margin: 0;
+    background-color: #f5f7fb;
+    font-family: Arial, sans-serif;
+    color: #243247;
+}
+
+.app-shell {
+    min-height: 100vh;
+}
+
+/* Navbar */
+.app-navbar {
+    background-color: #142b24;
+    padding: 16px 0;
+}
+
+.navbar-brand {
+    font-size: 23px;
+    letter-spacing: 0.5px;
+}
+
+/* Main content */
+.page-container {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+/* Page headings */
+.page-heading {
+    font-weight: 700;
+    color: #142b24;
+}
+
+.page-subtitle {
+    color: #77808e;
+}
+
+/* Cards */
+.card {
+    border-radius: 14px;
+}
+
+.card-body {
+    padding: 24px;
+}
+
+/* Buttons */
+.btn-success {
+    background-color: #198754;
+    border-color: #198754;
+}
+
+.btn-success:hover {
+    background-color: #146c43;
+}
+
+/* Search input */
+.search-input {
+    max-width: 350px;
+    border-radius: 8px;
+    padding: 10px 14px;
+}
+
+/* Employee table */
+.employee-table th {
+    background-color: #f0f3f7;
+    color: #425168;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.employee-table td {
+    padding: 15px 12px;
+}
+
+.employee-table tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+/* Employee ID */
+.employee-id {
+    background-color: #e8f0ff;
+    color: #2456a6;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+/* Footer */
+.app-footer {
+    text-align: center;
+    padding: 20px;
+    color: #84909d;
+    font-size: 13px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .page-container {
+        padding-top: 24px;
+    }
+
+    .card-body {
+        padding: 16px;
+    }
+}
